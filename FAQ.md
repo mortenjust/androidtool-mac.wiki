@@ -1,11 +1,11 @@
-## Features coming soon
+### Features coming soon
 * Custom folder for scripts and output images and videos
 
-## Video recording doesn't work
+### Video recording doesn't work
 * Check that you have at least Android 4.4 (KitKat), in which video recording was introduced. 
 * Make sure Developer mode and USB debugging is enabled
 
-## My phone can't be found
+### My phone can't be found
 * For Android, make sure Developer mode and USB debugging is enabled
 * For iPhone, you may need to open Xcode and verify that you can see your phone in Devices
 * Also for iPhone, make sure you press "Trust this computer" when plugging in your phone

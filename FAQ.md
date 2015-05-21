@@ -11,4 +11,4 @@
 * Also for iPhone, make sure you press "Trust this computer" when plugging in your phone
 
 ### iPhone Video recording doesn't work
-* Minimum OSX version for iOS video recording is 10.10 (Yosemite), but screenshots will work in 10.9a
+* Minimum OSX version for iOS video recording is 10.10 (Yosemite), but screenshots will work in 10.9

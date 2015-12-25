@@ -8,7 +8,7 @@
 ## Does manual screen capturing work?
 ### Screenshots
 * Open terminal on your mac and run these commands
-```shell
+```bash
 ~/Applications/AndroidTool.app/Contents/Resources/adb  shell screencap /sdcard/screen.png
 ~/Applications/AndroidTool.app/Contents/Resources/adb pull /sdcard/screen.png
 ```

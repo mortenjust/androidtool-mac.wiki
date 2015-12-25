@@ -12,3 +12,9 @@
 2. `~/Applications/AndroidTool.app/Contents/Resources/adb pull /sdcard/screen.png`
 
 ### Screen recordings
+* Open terminal on your mac and run these commands
+1. 
+```
+asdfjasdfdadsfsf
+asdfasdfads
+```

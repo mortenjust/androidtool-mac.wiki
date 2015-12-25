@@ -24,7 +24,6 @@
 
 ### Screen recordings from Android Wear
 * Open terminal on your mac and run these commands
-Thanks, <a href="http://www.tinmith.net/wayne/blog/2014/08/android-wear-screenrecord.htm">Wayne</a>
 
 ```bash
 ~/Applications/AndroidTool.app/Contents/Resources/adb shell screenrecord --o raw-frames /sdcard/test.raw
@@ -32,3 +31,4 @@ Thanks, <a href="http://www.tinmith.net/wayne/blog/2014/08/android-wear-screenre
 ~/Applications/AndroidTool.app/Contents/Resources/adb pull /sdcard/test.raw
 ffmpeg -f rawvideo -vcodec rawvideo -s 320x320 -pix_fmt rgb24 -r 10 -i test.raw  -an -c:v libx264 -filter:v -vf "format=fps=10,yuv420p" test.mp4
 ```
+Thanks, <a href="http://www.tinmith.net/wayne/blog/2014/08/android-wear-screenrecord.htm">Wayne</a>

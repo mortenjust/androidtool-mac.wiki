@@ -21,7 +21,7 @@
 (press Ctrl-C to stop)
 ~/Applications/AndroidTool.app/Contents/Resources/adb pull /sdcard/demo.mp4
 ```
-
+Please note that recordings are <a href="https://android.googlesource.com/platform/frameworks/av/+/lollipop-release/cmds/screenrecord/screenrecord.cpp">limited to 3 minutes</a> by the Android framework
 ### Screen recordings from Android Wear
 * Open terminal on your mac and run these commands
 
